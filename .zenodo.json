@@ -1,0 +1,14 @@
+{
+  "title": "GPU rental price index (weekly medians)",
+  "upload_type": "dataset",
+  "description": "<p>Weekly rental prices for data-center and consumer GPU models in US dollars per GPU-hour, as medians across cloud providers, for on-demand use and 3-, 6- and 12-month reservations. Each provider counts once in the median. Advertised prices, not prices paid.</p><p>Derived from the GetDeploying GPU rental price history (CC BY 4.0). Changes: selection of GPU models and terms, weekly medians across providers, joined VRAM and power columns. Live table: https://auradigitalglobal.com/gpu-rental-prices/</p>",
+  "creators": [
+    { "name": "Aura Digital EOOD" }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["GPU", "cloud GPU pricing", "GPU rental", "H100", "H200", "B200", "RTX PRO 6000", "AI infrastructure"],
+  "related_identifiers": [
+    { "identifier": "https://getdeploying.com/dataset/gpu-prices", "relation": "isDerivedFrom", "resource_type": "dataset" },
+    { "identifier": "https://auradigitalglobal.com/gpu-rental-prices/", "relation": "isSupplementTo", "resource_type": "other" }
+  ]
+}

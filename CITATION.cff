@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit GetDeploying as the source of the underlying data."
+type: dataset
+title: "GPU rental price index (weekly medians)"
+abstract: "Weekly rental prices for data-center and consumer GPU models in US dollars per GPU-hour, as medians across cloud providers, for on-demand use and 3-, 6- and 12-month reservations. Derived from the GetDeploying GPU rental price history (CC BY 4.0)."
+authors:
+  - name: "Aura Digital EOOD"
+    website: "https://auradigitalglobal.com/"
+license: CC-BY-4.0
+url: "https://auradigitalglobal.com/gpu-rental-prices/"
+repository-code: "https://github.com/auradigitalglobal/gpu-rental-price-index"
+keywords:
+  - GPU
+  - cloud GPU pricing
+  - GPU rental
+  - H100
+  - H200
+  - B200
+  - RTX PRO 6000
+  - AI infrastructure
+references:
+  - type: dataset
+    title: "GPU rental price history"
+    authors:
+      - name: "GetDeploying"
+    url: "https://getdeploying.com/dataset/gpu-prices"
+    license: CC-BY-4.0
