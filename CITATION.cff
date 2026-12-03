@@ -7,6 +7,7 @@ authors:
   - name: "Aura Digital EOOD"
     website: "https://auradigitalglobal.com/"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24800321"
 url: "https://auradigitalglobal.com/gpu-rental-prices/"
 repository-code: "https://github.com/auradigitalglobal/gpu-rental-price-index"
 keywords:

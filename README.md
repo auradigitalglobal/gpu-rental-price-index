@@ -1,4 +1,5 @@
 # GPU rental price index (weekly medians)
+n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24800321.svg)](https://doi.org/10.5281/zenodo.24800321)
 
 Weekly rental prices for 44 data-center and consumer GPU models, in US dollars per GPU-hour, as medians across cloud providers. On-demand prices and 3-, 6- and 12-month reservations. Updated every Monday with the last complete week (Monday to Sunday).
 
@@ -47,7 +48,7 @@ This dataset is released under the same licence, **CC BY 4.0**. When you reuse i
 
 ## Citation
 
-See `CITATION.cff`, or use the citation shown on the GitHub repository page.
+Cite the dataset with its DOI, which always points to the latest version: https://doi.org/10.5281/zenodo.24800321 (see also `CITATION.cff`).
 
 ## Maintainer
 
