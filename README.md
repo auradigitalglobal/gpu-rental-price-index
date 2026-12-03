@@ -23,7 +23,7 @@ Weeks in this release: 26 October 2026 to 29 November 2026 (5 weeks).
 | `gpu` | GPU model as named by the source |
 | `vram_gb` | GPU memory in GB |
 | `power_w` | Rated board power in watts |
-| `term` | `on_demand`, `reserved_3m`, `reserved_6m` or `reserved_12m` |
+| `term` | `on_demand`, `res_3`, `res_6` or `res_12` (3-, 6- and 12-month reservations) |
 | `median_usd_per_gpu_hour` | Median price across providers; each provider counts once |
 | `min_usd_per_gpu_hour`, `max_usd_per_gpu_hour` | Lowest and highest price for the model in that week, as aggregated by the source |
 | `providers` | Number of providers behind the median |
