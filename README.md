@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24800321.svg)](https://doi.org/10.5281/zenodo.24800321)
 
-Weekly rental prices for 44 data-center and consumer GPU models, in US dollars per GPU-hour, as medians across cloud providers. On-demand prices and 3-, 6- and 12-month reservations. Updated every Monday with the last complete week (Monday to Sunday).
+Weekly rental prices for 47 data-center and consumer GPU models, in US dollars per GPU-hour, as medians across cloud providers. On-demand prices and 3-, 6- and 12-month reservations. Updated every Monday with the last complete week (Monday to Sunday).
 
 Live table and charts: **https://auradigitalglobal.com/gpu-rental-prices/**
 
@@ -13,7 +13,7 @@ Live table and charts: **https://auradigitalglobal.com/gpu-rental-prices/**
 | `data/latest.csv` | The most recent complete week |
 | `data/gpu-rental-prices-weekly.csv` | All weeks published so far, one row per GPU, term and week |
 
-Weeks in this release: 26 October 2026 to 29 November 2026 (5 weeks).
+Weeks in this release: 26 October 2026 to 6 December 2026 (6 weeks).
 
 ## Columns
 
