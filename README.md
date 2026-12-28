@@ -13,7 +13,7 @@ Live table and charts: **https://auradigitalglobal.com/gpu-rental-prices/**
 | `data/latest.csv` | The most recent complete week |
 | `data/gpu-rental-prices-weekly.csv` | All weeks published so far, one row per GPU, term and week |
 
-Weeks in this release: 26 October 2026 to 13 December 2026 (7 weeks).
+Weeks in this release: 26 October 2026 to 27 December 2026 (8 weeks).
 
 ## Columns
 
